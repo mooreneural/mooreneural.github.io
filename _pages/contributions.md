@@ -341,6 +341,110 @@ button.contrib-tag:focus-visible {
     <div class="contrib-meta">
       <div class="contrib-date">Nov 2026</div>
       <div class="contrib-status">merged</div>
+      <div class="contrib-tags"><span class="contrib-tag" data-tag="bug">Bug fix</span><span class="contrib-tag" data-tag="compat">Compatibility</span></div>
+    </div>
+    <div class="contrib-body">
+      <div class="contrib-title">
+        <a href="https://github.com/ClawBio/ClawBio/pull/914" target="_blank" rel="noopener noreferrer">
+          Write proteomics-clock's text outputs as UTF-8 with LF line endings
+        </a>
+      </div>
+      <div class="contrib-repo">
+        <a href="https://github.com/ClawBio/ClawBio" target="_blank" rel="noopener noreferrer">ClawBio/ClawBio</a>
+        <a class="contrib-company" href="https://github.com/ClawBio" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-building" style="font-size: 0.65rem;"></i> ClawBio
+        </a>
+      </div>
+      <p class="contrib-desc">
+        Follow-up to the review of my cache fix (#802). The skill still wrote its report, metadata and reproducibility files in the locale encoding, so on Windows a character outside cp1252 in the input or output path crashed the run after the analysis had finished, leaving an empty file and no reproducibility bundle. Those writes and the cache's checksum sidecar now go through the repository's UTF-8, LF-only writer. That also makes the Windows <code>checksums.sha256</code> verify with <code>sha256sum -c</code>, which failed on every line before. Predictions, tables and figures are unchanged. Merged by
+        <a href="https://github.com/manuelcorpas" target="_blank" rel="noopener noreferrer">Manuel Corpas</a>.
+        <a href="https://github.com/ClawBio/ClawBio/commit/07b7d0a3beab016913798559d523ee9e6036a43f" target="_blank" rel="noopener noreferrer" style="font-family: monospace; font-size: 0.78rem; color: var(--global-text-color-light);">07b7d0a</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="contrib-item">
+    <div class="contrib-meta">
+      <div class="contrib-date">Nov 2026</div>
+      <div class="contrib-status">merged</div>
+      <div class="contrib-tags"><span class="contrib-tag" data-tag="tests">Tests</span><span class="contrib-tag" data-tag="compat">Compatibility</span></div>
+    </div>
+    <div class="contrib-body">
+      <div class="contrib-title">
+        <a href="https://github.com/ClawBio/ClawBio/pull/915" target="_blank" rel="noopener noreferrer">
+          Read repository text files as UTF-8 in the repo-level tests
+        </a>
+      </div>
+      <div class="contrib-repo">
+        <a href="https://github.com/ClawBio/ClawBio" target="_blank" rel="noopener noreferrer">ClawBio/ClawBio</a>
+        <a class="contrib-company" href="https://github.com/ClawBio" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-building" style="font-size: 0.65rem;"></i> ClawBio
+        </a>
+      </div>
+      <p class="contrib-desc">
+        43 reads in the repository's tests decoded UTF-8 files such as <code>skills/catalog.json</code> and the README with the locale encoding. On Windows, 11 tests failed with a <code>UnicodeDecodeError</code> before checking anything, and others silently read garbled text; CI runs only on Linux with a UTF-8 locale, so it never saw this. Each read now names UTF-8, with no assertion changes, and the PR maps the remaining locale-dependent reads and two failures in skill code for follow-ups. Merged by
+        <a href="https://github.com/manuelcorpas" target="_blank" rel="noopener noreferrer">Manuel Corpas</a>.
+        <a href="https://github.com/ClawBio/ClawBio/commit/26049400cf9d234f58054c97b11ac9a656daf697" target="_blank" rel="noopener noreferrer" style="font-family: monospace; font-size: 0.78rem; color: var(--global-text-color-light);">2604940</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="contrib-item">
+    <div class="contrib-meta">
+      <div class="contrib-date">Nov 2026</div>
+      <div class="contrib-status">merged</div>
+      <div class="contrib-tags"><span class="contrib-tag" data-tag="docs">Docs</span></div>
+    </div>
+    <div class="contrib-body">
+      <div class="contrib-title">
+        <a href="https://github.com/ClawBio/ClawBio/pull/916" target="_blank" rel="noopener noreferrer">
+          Run the demo in /analyse when the user has no file
+        </a>
+      </div>
+      <div class="contrib-repo">
+        <a href="https://github.com/ClawBio/ClawBio" target="_blank" rel="noopener noreferrer">ClawBio/ClawBio</a>
+        <a class="contrib-company" href="https://github.com/ClawBio" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-building" style="font-size: 0.65rem;"></i> ClawBio
+        </a>
+      </div>
+      <p class="contrib-desc">
+        The <code>/analyse</code> command told the agent to ask for a data file, while the repository's agent instructions say to run the demo instead when the user has none, so an agent loading both got two rules that disagreed. The command now uses the user's file if there is one and otherwise runs the skill's demo with <code>--output</code>, so a report is actually written. The PR also lists three catalog demo commands that don't run, for follow-ups. Merged by
+        <a href="https://github.com/manuelcorpas" target="_blank" rel="noopener noreferrer">Manuel Corpas</a>.
+        <a href="https://github.com/ClawBio/ClawBio/commit/2d303d8875a46959a734816ddf57781953ec84f7" target="_blank" rel="noopener noreferrer" style="font-family: monospace; font-size: 0.78rem; color: var(--global-text-color-light);">2d303d8</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="contrib-item">
+    <div class="contrib-meta">
+      <div class="contrib-date">Nov 2026</div>
+      <div class="contrib-status">merged</div>
+      <div class="contrib-tags"><span class="contrib-tag" data-tag="bug">Bug fix</span><span class="contrib-tag" data-tag="compat">Compatibility</span><span class="contrib-tag" data-tag="tests">Tests</span></div>
+    </div>
+    <div class="contrib-body">
+      <div class="contrib-title">
+        <a href="https://github.com/ClawBio/ClawBio/pull/892" target="_blank" rel="noopener noreferrer">
+          Read skills/catalog.json as UTF-8 in the shared demo runner
+        </a>
+      </div>
+      <div class="contrib-repo">
+        <a href="https://github.com/ClawBio/ClawBio" target="_blank" rel="noopener noreferrer">ClawBio/ClawBio</a>
+        <a class="contrib-company" href="https://github.com/ClawBio" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-building" style="font-size: 0.65rem;"></i> ClawBio
+        </a>
+      </div>
+      <p class="contrib-desc">
+        The shared demo runner read the skill catalog in the locale encoding, but the catalog is UTF-8 and holds non-ASCII text, including Chinese trigger keywords. On Windows every demo was reported as failed before it started, and all 22 demo snapshot tests raised errors; CI on Linux never saw it. The read now names UTF-8, with a test that runs the demo runner under an ASCII locale and fails on main on both Linux and Windows. Merged by
+        <a href="https://github.com/manuelcorpas" target="_blank" rel="noopener noreferrer">Manuel Corpas</a>.
+        <a href="https://github.com/ClawBio/ClawBio/commit/7bf2b915f75d12a707ca6030961680b93bc3b4a1" target="_blank" rel="noopener noreferrer" style="font-family: monospace; font-size: 0.78rem; color: var(--global-text-color-light);">7bf2b91</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="contrib-item">
+    <div class="contrib-meta">
+      <div class="contrib-date">Nov 2026</div>
+      <div class="contrib-status">merged</div>
       <div class="contrib-tags"><span class="contrib-tag" data-tag="tests">Tests</span></div>
     </div>
     <div class="contrib-body">
