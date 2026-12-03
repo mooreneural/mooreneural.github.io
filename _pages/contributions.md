@@ -339,6 +339,38 @@ button.contrib-tag:focus-visible {
 
   <div class="contrib-item">
     <div class="contrib-meta">
+      <div class="contrib-date">Dec 2026</div>
+      <div class="contrib-status">merged</div>
+      <div class="contrib-tags"><span class="contrib-tag" data-tag="validation">Validation</span><span class="contrib-tag" data-tag="tests">Tests</span></div>
+    </div>
+    <div class="contrib-body">
+      <div class="contrib-title">
+        <a href="https://github.com/ClawBio/ClawBio/pull/1008" target="_blank" rel="noopener noreferrer">
+          Gate model-evaluation result tables on each run's date and scope
+        </a>
+      </div>
+      <div class="contrib-repo">
+        <a href="https://github.com/ClawBio/ClawBio" target="_blank" rel="noopener noreferrer">ClawBio/ClawBio</a>
+        <a class="contrib-company" href="https://github.com/ClawBio" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-building" style="font-size: 0.65rem;"></i> ClawBio
+        </a>
+      </div>
+      <p class="contrib-desc">
+        ClawBio's rules say never to publish a benchmark figure without its date and scope, and its model-evaluation
+        plan will publish tables of model runs. Built the results layer for that: a summary format for one run (date,
+        commit, task-set hash, scope, model, settings, tokens, cost, hardware) with a validator that names every
+        problem, and a table renderer that refuses to print any run whose summary is incomplete, so a figure can't
+        appear without its date and scope. The validator also refuses hardware fields that look like file paths,
+        network shares or <code>user@host</code>, rejects NaN and infinity, and sorts rows so the table doesn't
+        depend on input order. Ships no results and adds no dependency. Merged by
+        <a href="https://github.com/manuelcorpas" target="_blank" rel="noopener noreferrer">Manuel Corpas</a>.
+        <a href="https://github.com/ClawBio/ClawBio/commit/8d3ffd1722e0921ac9558ce5b65a5fa96fc0b330" target="_blank" rel="noopener noreferrer" style="font-family: monospace; font-size: 0.78rem; color: var(--global-text-color-light);">8d3ffd1</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="contrib-item">
+    <div class="contrib-meta">
       <div class="contrib-date">Nov 2026</div>
       <div class="contrib-status">merged</div>
       <div class="contrib-tags"><span class="contrib-tag" data-tag="bug">Bug fix</span><span class="contrib-tag" data-tag="compat">Compatibility</span></div>
