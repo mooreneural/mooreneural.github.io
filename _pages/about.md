@@ -21,6 +21,8 @@ Researcher working at the interface of neuroscience, natural products, and AI-dr
 
 I am the author of <a href="https://github.com/mooreneural/lacuna">Lacuna</a>, an open-source tool for finding cryptic binding pockets that only appear as a protein or RNA moves. It is available on Claude Science, GPT-Rosalind, Tamarind Bio, and Neurosnap.
 
+I am one of 15 Fellows in the <a href="https://catalyst.mit.edu/catalyst-at-mit-linq-welcomes-15-fellows-to-the-2027-cohort/">2027 Catalyst cohort</a> at MIT linQ, part of MIT's Institute for Medical Engineering and Science. Starting in January 2027, the six-month fellowship trains a cross-disciplinary cohort in a needs-driven approach to biomedical technology innovation.
+
 <style>
   .featured-box {
     border: 1px solid var(--global-divider-color);
