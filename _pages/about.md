@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student @ <a href='https://soilcrop.tamu.edu/people/moore-clayton/'>Texas A&M University</a>.
+subtitle: Catalyst Fellow @ <a href='https://catalyst.mit.edu/catalyst-at-mit-linq-welcomes-15-fellows-to-the-2027-cohort/'>Massachusetts Institute of Technology</a>.<br>Ph.D. Student @ <a href='https://soilcrop.tamu.edu/people/moore-clayton/'>Texas A&M University</a>.
 
 profile:
   align: right
