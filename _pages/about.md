@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Catalyst Fellow @ <a href='https://catalyst.mit.edu/catalyst-at-mit-linq-welcomes-15-fellows-to-the-2027-cohort/'>Massachusetts Institute of Technology</a>.<br>Ph.D. Student @ <a href='https://soilcrop.tamu.edu/people/moore-clayton/'>Texas A&M University</a>.
+subtitle: Catalyst Fellow <span class='aff-sep'>|</span> <a href='https://catalyst.mit.edu/catalyst-at-mit-linq-welcomes-15-fellows-to-the-2027-cohort/'>Massachusetts Institute of Technology</a><br>Ph.D. Student <span class='aff-sep'>|</span> <a href='https://soilcrop.tamu.edu/people/moore-clayton/'>Texas A&M University</a>
 
 profile:
   align: right
@@ -24,6 +24,12 @@ I am the author of <a href="https://github.com/mooreneural/lacuna">Lacuna</a>, a
 I am one of 15 Fellows in the <a href="https://catalyst.mit.edu/catalyst-at-mit-linq-welcomes-15-fellows-to-the-2027-cohort/">2027 Catalyst cohort</a> at MIT linQ, part of MIT's Institute for Medical Engineering and Science. Starting in January 2027, the six-month fellowship trains a cross-disciplinary cohort in a needs-driven approach to biomedical technology innovation.
 
 <style>
+  .aff-sep {
+    color: var(--global-text-color-light);
+    opacity: 0.6;
+    font-weight: 300;
+    margin: 0 0.35em;
+  }
   .featured-box {
     border: 1px solid var(--global-divider-color);
     border-left: 3px solid var(--global-theme-color);
