@@ -34,6 +34,9 @@ projects:
       - name: "zPocket evaluation (arXiv)"
         url: "https://arxiv.org/abs/2610.17696"
         icon: "fas fa-file-lines"
+      - name: "Neurosnap docking guide"
+        url: "https://neurosnap.ai/blog/post/which-compounds-are-worth-testing-a-guide-to-online-molecular-docking-and-co-folding/6b0cbb890cb9c8345ee61688"
+        icon: "fas fa-newspaper"
     languages:
       - name: "Python"
         icon: "fab fa-python"
